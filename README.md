@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> For pub/sub examples, see [dapr-pub-sub-deep-dive](https://github.com/diagrid-labs/dapr-pub-sub-deep-dive).
+
 # Streaming PubSub in the Dapr Python SDK
 
 These examples demonstrate how to use the Dapr Python SDK to create a subscriber application that listens to a topic and receives messages from a publisher application. The subscriber application can be run in two modes: regular subscription and streaming subscription.
